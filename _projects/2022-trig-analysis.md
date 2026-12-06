@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Statics and Mechanics of Solids: Truss Bridge
+description: Class project designing pedestrian bridge
 technologies:
   - MATLAB
   - Python
