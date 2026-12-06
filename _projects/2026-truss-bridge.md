@@ -6,10 +6,9 @@ technologies:
   - Statics
   - Google Sheets
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
----
+image: /assets/images/Final Design P4.jpeg
 
+---
 
 ## 1. Executive Summary and Objectives
 
@@ -53,14 +52,17 @@ I compared two common bridge truss types, Pratt and Warren, each with two panel 
 | Warren-4 | 4 | 3 m | 15 | 9 |
 | Warren-6 | 6 | 2 m | 23 | 13 |
 
-All designs are statically determinate and rigid, since each one satisfied m + r = 2j$$
-
+All designs are statically determinate and rigid, since each one satisfied m + r = 2j
+Pratt 4 Cell FBD:
 ![Pratt-4 sketch]({{ "/assets/images/Pratt4.jpeg" | relative_url }})
 
+Pratt 6 Cell FBD:
 ![Pratt-6 sketch]({{ "/assets/images/Pratt6.jpeg" | relative_url }})
 
+Warren 4 Cell FBD:
 ![Warren-4 sketch]({{ "/assets/images/Warren4.jpeg" | relative_url }})
 
+Warren 6 Cell FBD:
 ![Warren-6 sketch]({{ "/assets/images/Warren6.jpeg" | relative_url }})
 
 **Pratt truss** In a Pratt truss, the diagonals are in tension and the short verticals are in compression. This works well because buckling strength drops with shorter members.
@@ -171,7 +173,7 @@ Cross Section Design:
 ![Cross Section]({{ "/assets/images/Cross Section.png" | relative_url }})\
 
 **Final Design Drawing:**
-![Final Design]({{ "/assets/images/Final Design P4.png" | relative_url }})
+![Final Design]({{ "/assets/images/Final Design P4.jpeg" | relative_url }})
 
 
 ## 10. Limitations and Future Work
