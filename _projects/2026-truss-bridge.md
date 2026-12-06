@@ -53,7 +53,7 @@ I compared two common bridge truss types, Pratt and Warren, each with two panel 
 | Warren-4 | 4 | 3 m | 15 | 9 |
 | Warren-6 | 6 | 2 m | 23 | 13 |
 
-All designs are statically determinate and rigid, since each one satisfied $$m + r = 2j$$
+All designs are statically determinate and rigid, since each one satisfied m + r = 2j$$
 
 ![Pratt-4 sketch]({{ "/assets/images/Pratt4.jpeg" | relative_url }})
 
@@ -65,12 +65,12 @@ All designs are statically determinate and rigid, since each one satisfied $$m +
 
 **Pratt truss** In a Pratt truss, the diagonals are in tension and the short verticals are in compression. This works well because buckling strength drops with shorter members.
 
-**P<sub>cr</sub> = pi^2EI/L^2**
+**P<sub>cr</sub> = px<sup>2</sup>EI/L^2**
 
 The longer members in tension can't buckle, so their only limitation is yield FOS.
 
 **Truss Comparison**
-Some common truss designs include Warren, Pratt, K Truss, and Howe. I selected Pratt and Warren for this analysis. These are two of the most common truss bridge designs and have notable variance in geometry. This allows for the comparison of member orientation. Pratt has diagonals in tension and verticals in compression. The longer members can’t buckle. Warren on the other hand, has no verticals and fewer members/joints total. This means there's less total material and weight is reduced. However, warren has long diagonals in compression, which might cause buckling under less load. 
+Some common truss designs include Warren, Pratt, K Truss, and Howe. I selected Pratt and Warren for this analysis. These are two of the most common truss bridge designs and have notable variance in geometry. This allows for the comparison of member orientation. Pratt has diagonals in tension and verticals in compression,so the longer members can’t buckle. Warren on the other hand, has no verticals and fewer members/joints total. This means there's less total material and weight is reduced. However, Warren has long diagonals in compression, which might cause buckling under less load. 
 
 **Designs not considered:**
 - **Warren with verticals:** Extremely similar geometry to Pratt.
@@ -158,11 +158,22 @@ Now that I decided on geometry, design, and material, I was able to account for 
 
 I now had to ensure that the selected design had a midpoint deflection under 25mm using the formula deflection = FfL/AE. I redrew the FBD for the Pratt 4 cell configuration, this time adding a downward 1 kN force on joint C, and the corresponding 0.5 kN upward reactions. Then using the method of joints, I determined the f value for each member. I added these to the google sheets chart and calculated the total deflection at point C to be 14.47 mm. Because of the symmetry of the system, Point C deflects the most and is therefore the only point that needs verification. 
 
-
+Meathod of Joints to determine f:
 ![Deflection MOJ]({{ "/assets/images/Deflection MOJ.jpeg" | relative_url }})
+f and FfL/EA calculations: 
 ![FfL/AE Calcs]({{ "/assets/images/FfLAE Calcs.png" | relative_url }})
 
 
 ## 9. Final design Drawing
+
+Final design is a 4 cell Pratt truss that spans 12m long x 2m wide. Member cross sections are circular and hollow. Bottom Chord, vertical, and diagonal members have diameters of 21.3 cm, and 2.3 cm thickness. Top chord and end post members have diameeters of 76.1 cm with 2.6 cm thickness.
+Cross Section Design:
+![Cross Section]({{ "/assets/images/Cross Section.png" | relative_url }})\
+
+**Final Design Drawing:**
+![Final Design]({{ "/assets/images/Final Design P4.png" | relative_url }})
+
+
 ## 10. Limitations and Future Work
 
+One major limitation with my meathodology was that I didn't optimize every member's sizing. I categorized top chord, diagonals, etc and found sizing based on groups, however if instead I found the smallest allowable size for each member I could've decreased total mass. I also made a few critical assumptions like evenly distributed loads and no shear stress in pins. If I were to expand on this project I would further address these problems as well as test more truss designs and materials. 
