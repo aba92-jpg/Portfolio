@@ -87,11 +87,13 @@ Some common truss designs include Warren, Pratt, K Truss, and Howe. I selected P
 
 **Supports.** Pin support on the left and roller support on the right. Using equilibrium equations I found that each reaction carries a vertical 7.5 kN. The horizontal reaction at the pin is 0.
 
-**Materials considered:**
+**Materials considered:**//
+
 | Material | Yield strength | Elastic modules | Density |
 |---|---|---|---|
 | A36 steel | 250 Mpa | 200 Gpa | 7860 kg/m^3  |
 |6061-T6 aluminum | 240 Mpa | 70 Gpa | 2710 kg/m^3 |
+
 ## 4. Free-Body Diagrams and Member Forces
 
 I solved the designs using the meathod of joints. I wrote member forces in terms of variables like truss height, cell number, and member length for the later analysis. 
@@ -101,11 +103,66 @@ I solved the designs using the meathod of joints. I wrote member forces in terms
 ![Method of Joints Warren-4]({{ "/assets/images/MOJ-W4.jpeg" | relative_url }})
 ![Method of Joints Warren-6]({{ "/assets/images/MOJ-W6.jpeg" | relative_url }})
 
+![Pratt-4 Force Calculations]({{ "/assets/images/MOJ-Table ex.png" | relative_url }})
+
 
 ## 5. Sizing Method
+
+Using the stress and Euler's buckling equations, I was able to set limits on what each member's required area (A_req = 2F/yield stress) and I (I_req = 2FL^2/pi^2E) based on it's internal force.\
+
+I then used an online catalog of round tubes to pick the lightest tube that satisfied our requirements for each type of member. This gave A_actual and I_actual values. I then calculated each members stress, yield FOS, critical buckling load, buckling FOS, and mass.\
+
+By dictating the maximum area and I values needed for each member type, I filtered for the smallest allowable area and I in our table of sizes. This automatically selects the sizing option that saves the most weight while still maintaining the FOS=2 requirement.\
+
+Member Chart Pratt-4:
+![Member Chart Pratt-4]({{ "/assets/images/Member Chart P4.png" | relative_url }})
+Member Chart Pratt-6:
+![Member Chart Pratt-6]({{ "/assets/images/Member Chart P6.png" | relative_url }})
+Member Chart Warren-4:
+![Member Chart Warren-4]({{ "/assets/images/Member Chart W4.png" | relative_url }})
+Member Chart Warren-6:
+![Member Chart Warren-6]({{ "/assets/images/Member Chart W6.png" | relative_url }})
+
+Sizing Chart Pratt-4:
+![Sizing Chart Pratt-4]({{ "/assets/images/Sizing Chart P4.png" | relative_url }})
+
+
 ## 6. Height Study
+
+Using one design (Pratt 4 Cell in steel), I examined the total mass, min yield FOS, min buckling FOS, and tube sizes when h is set to 2, 2.5, and 3.
+
+Example Height Study Chart: Pratt-4 h=2.0
+![Example Height Study Chart]({{ "/assets/images/P4 Height Study Steel.png" | relative_url }})
+
+By comparing the results of 4 cell Pratt with h=2,2.5, and 3, I was able to determine that h=2 minimized truss weight while maintaining system requiements. I stuck with h=2 for the rest of the analysis. 
+
+
 ## 7. Design and Material Comparison
-## 8. Final verification: Self weight, FOS, Deflection 
+
+To compare the 4 design options (Pratt 4 cell, Pratt 6 cell, Warren 4 cell, Warren 6 cell), set h=2 since that minimizes total mass. Then compare 4 designs using each material. This allowed me to find the optimal configuration for both steel and aluminum, and evaluate the 2.\
+
+
+Using steel, the Pratt 6 cell design was the best, with m=145.8 kg and buckling FOS = 2.48
+![P-6 Steel Chart]({{ "/assets/images/P6 Steel.png" | relative_url }})
+
+Using aluminum, the Pratt 4 cell design was the best, with m=61.7 kg and buckling FOS = 2.13
+![P-4 Aluminum Chart]({{ "/assets/images/P4 Aluminum.png" | relative_url }})
+
+Comparing all 8 of the material, design combinations, Pratt 4 cell with aluminum was the best.
+
+## 8. Final verification: Self weight, Deflection 
+**Incorperating Weight of Members**
+Now that I decided on geometry, design, and material, I was able to account for the weight of members. The total mass of the system is 61.68 kg which contributes 0.303 kN weight to each truss. I then distributed the added weight over the members relatively to how much load they held. The previous total load was 15kN on each truss, so the 0.303 kN addition resulted in a 2% increase. To account for this I multiplied the internal force of each member by 1.02.
+
+**Deflection**
+
+I now had to ensure that the selected design had a midpoint deflection under 25mm using the formula deflection = FfL/AE. I redrew the FBD for the Pratt 4 cell configuration, this time adding a downward 1 kN force on joint C, and the corresponding 0.5 kN upward reactions. Then using the method of joints, I determined the f value for each member. I added these to the google sheets chart and calculated the total deflection at point C to be 14.47 mm. Because of the symmetry of the system, Point C deflects the most and is therefore the only point that needs verification. 
+
+
+![Deflection MOJ]({{ "/assets/images/Deflection MOJ.jpeg" | relative_url }})
+![FfL/AE Calcs]({{ "/assets/images/FfLAE Calcs.png" | relative_url }})
+
+
 ## 9. Final design Drawing
 ## 10. Limitations and Future Work
 
