@@ -67,7 +67,7 @@ Warren 6 Cell FBD:
 
 **Pratt truss** In a Pratt truss, the diagonals are in tension and the short verticals are in compression. This works well because buckling strength drops with shorter members.
 
-**P<sub>cr</sub> = px<sup>2</sup>EI/L^2**
+**P<sub>cr</sub> = π<sup>2</sup>EI/L^2**
 
 The longer members in tension can't buckle, so their only limitation is yield FOS.
 
@@ -89,7 +89,7 @@ Some common truss designs include Warren, Pratt, K Truss, and Howe. I selected P
 
 **Supports.** Pin support on the left and roller support on the right. Using equilibrium equations I found that each reaction carries a vertical 7.5 kN. The horizontal reaction at the pin is 0.
 
-**Materials considered:**//
+**Materials considered:**
 
 | Material | Yield strength | Elastic modules | Density |
 |---|---|---|---|
@@ -110,7 +110,7 @@ I solved the designs using the meathod of joints. I wrote member forces in terms
 
 ## 5. Sizing Method
 
-Using the stress and Euler's buckling equations, I was able to set limits on what each member's required area (A_req = 2F/yield stress) and I (I_req = 2FL^2/pi^2E) based on it's internal force.\
+Using the stress and Euler's buckling equations, I was able to set limits on what each member's required area (A_req = 2F/yield stress) and I (I_req = 2FL^2/pi^2E) based on its internal force.\
 
 I then used an online catalog of round tubes to pick the lightest tube that satisfied our requirements for each type of member. This gave A_actual and I_actual values. I then calculated each members stress, yield FOS, critical buckling load, buckling FOS, and mass.\
 
@@ -141,7 +141,7 @@ By comparing the results of 4 cell Pratt with h=2,2.5, and 3, I was able to dete
 
 ## 7. Design and Material Comparison
 
-To compare the 4 design options (Pratt 4 cell, Pratt 6 cell, Warren 4 cell, Warren 6 cell), set h=2 since that minimizes total mass. Then compare 4 designs using each material. This allowed me to find the optimal configuration for both steel and aluminum, and evaluate the 2.\
+To compare the 4 design options (Pratt 4 cell, Pratt 6 cell, Warren 4 cell, Warren 6 cell), set h=2 since that minimizes total mass. Then compare 4 designs using each material. This allowed me to find the optimal configuration for both steel and aluminum.\
 
 
 Using steel, the Pratt 6 cell design was the best, with m=145.8 kg and buckling FOS = 2.48
