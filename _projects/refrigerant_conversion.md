@@ -55,6 +55,7 @@ Both heat exchangers operate on the saturation dome. Each pressure is the satura
 
 h1= 366.52 kJ/kg, s1=1.5987 kJ/kg, v1 = 0.0482 m^3/kg
 
+
 **State 3:** saturated liquid at 50°C
 
 h3=269.85 kJ/kg
