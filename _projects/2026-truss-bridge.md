@@ -34,7 +34,7 @@ A 4-panel Pratt truss with inclined end posts, 2.0 m tall, built from 6061-T6 al
 
 
 Material:	6061-T6 aluminum \\
-Total Mass:	61.683 \\
+Total Mass:	61.683 kg\\
 Minimum yield FOS:	3.820 \\
 Minimum buckling FOS:	2.086 \\
 Midspan defleection: 14.5 mm 
@@ -52,7 +52,8 @@ I compared two common bridge truss types, Pratt and Warren, each with two panel 
 | Warren-4 | 4 | 3 m | 15 | 9 |
 | Warren-6 | 6 | 2 m | 23 | 13 |
 
-All designs are statically determinate and rigid, since each one satisfied m + r = 2j
+All designs are statically determinate and rigid, since each one satisfied m + r = 2j\\
+
 Pratt 4 Cell FBD:
 ![Pratt-4 sketch]({{ "/assets/images/Pratt4.jpeg" | relative_url }})
 
@@ -98,7 +99,9 @@ Some common truss designs include Warren, Pratt, K Truss, and Howe. I selected P
 
 ## 4. Free-Body Diagrams and Member Forces
 
-I solved the designs using the meathod of joints. I wrote member forces in terms of variables like truss height, cell number, and member length for the later analysis. 
+I solved the designs using the meathod of joints. I wrote member forces in terms of variables like truss height, cell number, and member length for the later analysis. \\
+
+Method of Joints:
 
 ![Method of Joints Pratt-4]({{ "/assets/images/MOJ-P4.jpeg" | relative_url }})
 ![Method of Joints Pratt-6]({{ "/assets/images/MOJ-P6.jpeg" | relative_url }})
@@ -110,11 +113,11 @@ I solved the designs using the meathod of joints. I wrote member forces in terms
 
 ## 5. Sizing Method
 
-Using the stress and Euler's buckling equations, I was able to set limits on what each member's required area (A_req = 2F/yield stress) and I (I_req = 2FL^2/pi^2E) based on its internal force.\
+Using the stress and Euler's buckling equations, I was able to set limits on what each member's required area (A_req = 2F/yield stress) and I (I_req = 2FL^2/pi^2E) based on its internal force.
 
-I then used an online catalog of round tubes to pick the lightest tube that satisfied our requirements for each type of member. This gave A_actual and I_actual values. I then calculated each members stress, yield FOS, critical buckling load, buckling FOS, and mass.\
+I then used an online catalog of round tubes to pick the lightest tube that satisfied our requirements for each type of member. This gave A_actual and I_actual values. I then calculated each members stress, yield FOS, critical buckling load, buckling FOS, and mass.
 
-By dictating the maximum area and I values needed for each member type, I filtered for the smallest allowable area and I in our table of sizes. This automatically selects the sizing option that saves the most weight while still maintaining the FOS=2 requirement.\
+By dictating the maximum area and I values needed for each member type, I filtered for the smallest allowable area and I in our table of sizes. This automatically selects the sizing option that saves the most weight while still maintaining the FOS=2 requirement.
 
 Member Chart Pratt-4:
 ![Member Chart Pratt-4]({{ "/assets/images/Member Chart P4.png" | relative_url }})
