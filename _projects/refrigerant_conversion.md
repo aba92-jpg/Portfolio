@@ -6,6 +6,7 @@ technologies:
   - Thermodynamics
   - Google Sheets
 featured: true   # change to true to always show this project on your home page
+image: /assets/images/Thermo PP Chart.png
 
 ---
 
