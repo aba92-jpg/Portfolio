@@ -16,7 +16,7 @@ An automobile's air conditioning system designed for R-134a is being redesigned 
 
 ## 2. System Description and Assumptions
 
-The system is an ideal cycle with processes: compressor (1-2), condenser (2-3), expansion valve (3-4), evaporator (4-2).
+The system is an ideal cycle with processes: compressor (1-2), condenser (2-3), expansion valve (3-4), evaporator (4-1).
 
 The design requirements are as follows:
 
@@ -97,9 +97,9 @@ R-1234yf vs R-134a result comarisons:
 ![Thermo Comparison Table]({{ "/assets/images/Thermo PP Chart.png" | relative_url }})
 
 Note: Questions 1,2 and 4-7 are answered by the percent changes in the table above. 
-3. Compressor displacement: Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel and Vd,yf/Vd,134a=V1,yf/V1=1.144. This means there's a 14.4% increase required to maintain the same cooling capacity.
+**3.** Compressor displacement: Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel and Vd,yf/Vd,134a=V1,yf/V1=1.144. This means there's a 14.4% increase required to maintain the same cooling capacity.
 
-8. Engineering Discussion: 
+**8.** Engineering Discussion: 
 
 R-1234yf absorbs less heat per kg than R-134a (25.2% less), partly because more if it becomes vapor across the expansion valve. To deliver the same 6.5 kW it needs 33.6% more mass flow. The compressor has to move move mass so it needs larger displacement and in turn uses more power. The expansion valve also has to pass 33.6% more mass, so it likely needs a larger opeening. 
 
