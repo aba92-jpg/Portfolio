@@ -72,6 +72,10 @@ At 50°C, sg = 1.6092 kJ/kgK. Since s2s is between sg and sf state 2s is a mixtu
 
 Using the equation efficiency = h2s-h1/h2-h1... h2 = 395.94kJ/kg
 
+
+**Thermodynamic State Table:**
+![Thermo State Table]({{ "/assets/images/Thermo PP State Table.png" | relative_url }})
+
 ## Part C: Calculate R-1234yf system performance
 
 Refrigeration effect: qe= h1-h4= **96.67 kJ/kg** 
@@ -93,7 +97,7 @@ R-1234yf vs R-134a result comarisons:
 ![Thermo Comparison Table]({{ "/assets/images/Thermo PP Chart.png" | relative_url }})
 
 Note: Questions 1,2 and 4-7 are answered by the percent changes in the table above. 
-3. Compressor displacement: Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel and Vd,yf/Vd,134a=V1,yf/V1=1.44. This means there's a 14.4% increase required to maintain the same cooling capacity.
+3. Compressor displacement: Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel and Vd,yf/Vd,134a=V1,yf/V1=1.144. This means there's a 14.4% increase required to maintain the same cooling capacity.
 
 8. Engineering Discussion: 
 
